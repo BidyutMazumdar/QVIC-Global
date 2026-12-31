@@ -1,12 +1,17 @@
 cff-version: 1.2.0
 message: >-
-  If you use, evaluate, reference, or build upon QVIC-Global™ V2.0.0,
-  please cite the version-specific Zenodo record listed below.
+  If you use, evaluate, cite, reference, reproduce, or build upon
+  QVIC-Global™ V2.0.0, please cite this version-specific software
+  release using the preferred citation provided below. For version-family
+  identification, use the concept DOI listed under identifiers.
+
 type: software
 
 title: >-
-  QVIC-Global™ V2.0.0 — Commercial Cryptographic Migration Intelligence,
-  Governance & Enterprise Planning Platform
+  QVIC-Global™ V2.0.0 — Global Cryptographic Migration Intelligence:
+  Commercial Software for Cryptographic Inventory Assessment,
+  Advisory Prioritization, Dependency Analysis, Migration Governance,
+  and Enterprise Transition Planning
 
 authors:
   - family-names: Mazumdar
@@ -20,39 +25,103 @@ doi: "10.5281/zenodo.24139693"
 url: "https://zenodo.org/records/24139693"
 repository-code: "https://github.com/BidyutMazumdar/QVIC-Global"
 
+publisher: "Bidyut Mazumdar"
+
+license: "LicenseRef-QVIC-Global-Proprietary"
+
 identifiers:
   - type: doi
     value: "10.5281/zenodo.18378900"
-    description: "Concept DOI identifying the QVIC-Global version family."
+    description: >-
+      Concept DOI identifying the QVIC-Global™ version family.
+      Use the version-specific DOI above when citing V2.0.0.
 
 keywords:
-  - cryptographic migration
+  - QVIC-Global
+  - cryptographic migration intelligence
+  - cryptographic modernization
   - post-quantum cryptography
   - PQC transition assessment
   - cryptographic inventory
+  - cryptographic asset assessment
+  - weighted advisory prioritization
   - dependency graph analysis
+  - directed dependency graphs
+  - dependency-cycle detection
   - migration planning
   - migration governance
-  - advisory prioritization
-  - enterprise software
-  - Python
+  - enterprise technology transition
+  - cybersecurity governance
+  - cryptographic risk assessment
+  - evidence integrity
+  - SHA-256
+  - hash-linked event records
+  - Python software
+  - FastAPI
+  - SQLite
+  - Linux integration
+  - proprietary commercial software
+  - enterprise software licensing
 
 abstract: >-
-  QVIC-Global™ V2.0.0 is a proprietary Python-based commercial software
-  implementation for structured cryptographic inventory processing,
-  configurable weighted advisory prioritization, dependency graph analysis,
-  dependency-aware migration planning, and supporting governance workflows.
-  The release includes a local FastAPI evaluation interface, tenant-scoped
-  SQLite persistence, SHA-256 file-integrity operations, local hash-linked
-  event records, a simulated hardware connector, command-line workflows,
-  and Linux integration resources. The implementation operates on supplied
-  inventory and dependency records. Its prioritization model is advisory
-  and has not undergone independent empirical validation. The release is
-  an evaluation-stage implementation, not a production-operated SaaS
-  service, autonomous migration controller, or independently certified
-  cybersecurity product.
+  QVIC-Global™ V2.0.0 (Global Cryptographic Migration Intelligence)
+  is a proprietary Python-based commercial software implementation
+  designed to support structured cryptographic inventory processing,
+  configurable weighted advisory prioritization, dependency graph
+  analysis, dependency-aware migration planning, and associated
+  governance workflows.
 
-license: "LicenseRef-QVIC-Global-Proprietary"
+  The implementation processes supplied cryptographic inventory and
+  dependency records. Its prioritization engine applies a configurable
+  seven-factor weighted linear model using criticality, exposure,
+  data lifetime, cryptographic concern, dependency centrality,
+  uncertainty, and rollback difficulty. The resulting index is an
+  advisory prioritization measure based on supplied assessment inputs
+  and configured policy weights; it is not an empirically validated
+  predictor of compromise, financial loss, or cybersecurity incidents.
+
+  Dependency analysis includes directed graph representation,
+  topological ordering, dependency-cycle detection, and downstream
+  impact identification. The migration-planning component generates
+  proposed planning sequences for human review and does not execute
+  production cryptographic migration or modify live infrastructure.
+
+  The release also includes a local FastAPI evaluation interface,
+  tenant-scoped SQLite persistence, a browser-based evaluation console,
+  command-line workflows, SHA-256 file-integrity operations, local
+  hash-linked JSONL event records, and a hardware connector contract
+  with a simulated adapter. Linux installation and systemd service
+  resources, Docker deployment resources, structured schemas,
+  mathematical specifications, test vectors, verification materials,
+  an SPDX Software Bill of Materials, and third-party notices are
+  included in the release package.
+
+  The packaged automated test suite contains 23 tests. The recorded
+  clean-extraction test execution reports 23 tests passed and
+  zero test failures. These results relate to the behaviours exercised
+  by the supplied test suite and do not establish complete software
+  correctness, independent security assurance, or production readiness.
+
+  The implementation operates on supplied records and does not claim
+  automatic enterprise-wide cryptographic asset discovery, complete
+  infrastructure dependency discovery, autonomous migration execution,
+  or validated physical hardware integration. The hardware adapter
+  is simulated. SQLite is the operational persistence layer in this
+  release; PostgreSQL is provided as a reference schema only.
+
+  QVIC-Global™ V2.0.0 is an evaluation-stage commercial software
+  implementation. It is not represented as a production-operated
+  SaaS service, independently certified cybersecurity product,
+  or independently security-audited deployment. The prioritization
+  model has not undergone independent empirical calibration or
+  predictive-performance validation.
+
+  The software is distributed under proprietary commercial evaluation
+  and licensing terms. Production deployment, commercial exploitation,
+  modification, redistribution, sublicensing, OEM integration,
+  hosted-service delivery, and technology transfer require
+  authorization under applicable written agreements. Third-party
+  components remain subject to their respective licences and notices.
 
 preferred-citation:
   type: software
@@ -61,8 +130,10 @@ preferred-citation:
       given-names: Bidyut
       orcid: "https://orcid.org/0009-0007-5615-3558"
   title: >-
-    QVIC-Global™ V2.0.0 — Commercial Cryptographic Migration Intelligence,
-    Governance & Enterprise Planning Platform
+    QVIC-Global™ V2.0.0 — Global Cryptographic Migration Intelligence:
+    Commercial Software for Cryptographic Inventory Assessment,
+    Advisory Prioritization, Dependency Analysis, Migration Governance,
+    and Enterprise Transition Planning
   version: "2.0.0"
   date-released: "2026-11-11"
   publisher: "Bidyut Mazumdar"
