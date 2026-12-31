@@ -1,79 +1,90 @@
 
 # QVIC-Global™ V2.0.0
-## Global Cryptographic Migration Intelligence, Governance, Dependency Analysis & Enterprise Planning Platform
+
+## Global Cryptographic Migration Intelligence, Governance, Dependency Analysis & Enterprise Cryptographic Modernization Planning Platform
 
 <p align="center">
 
-[![Proprietary Commercial IP](https://img.shields.io/badge/INTELLECTUAL_PROPERTY-PROPRIETARY_COMMERCIAL_IP-8A2BE2?style=for-the-badge)](https://zenodo.org/records/24139693)
+[![Proprietary Commercial Intellectual Property](https://img.shields.io/badge/INTELLECTUAL_PROPERTY-PROPRIETARY_COMMERCIAL_IP-8A2BE2?style=for-the-badge)](https://zenodo.org/records/24139693)
 [![Commercial Software](https://img.shields.io/badge/PRODUCT-COMMERCIAL_SOFTWARE-0052CC?style=for-the-badge)](https://github.com/BidyutMazumdar/QVIC-Global)
-[![Restricted Distribution](https://img.shields.io/badge/DISTRIBUTION-RESTRICTED-red?style=for-the-badge)](https://zenodo.org/records/24139693)
-[![Version](https://img.shields.io/badge/VERSION-2.0.0-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.24139693)
+[![Restricted Distribution](https://img.shields.io/badge/DISTRIBUTION-RESTRICTED-E53935?style=for-the-badge)](https://zenodo.org/records/24139693)
+[![Version 2.0.0](https://img.shields.io/badge/VERSION-2.0.0-0288D1?style=for-the-badge)](https://doi.org/10.5281/zenodo.24139693)
 
-[![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
-[![FastAPI](https://img.shields.io/badge/API-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
-[![SQLite](https://img.shields.io/badge/Database-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)](https://www.sqlite.org/)
-[![Linux](https://img.shields.io/badge/Platform-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)]
-(https://www.linux.org/)
-[![Tests](https://img.shields.io/badge/Automated_Tests-23%2F23_PASS-success?style=flat-square)](https://zenodo.org/records/24139693)
-[![License](https://img.shields.io/badge/LICENSE-PROPRIETARY-orange?style=flat-square)](https://zenodo.org/records/24139693)
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0007--5615--3558-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0007-5615-3558)
+[![Python 3.11+](https://img.shields.io/badge/PYTHON-3.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![FastAPI](https://img.shields.io/badge/API-FASTAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+[![SQLite](https://img.shields.io/badge/DATABASE-SQLITE-003B57?style=for-the-badge&logo=sqlite&logoColor=white)](https://www.sqlite.org/)
+[![Linux](https://img.shields.io/badge/PLATFORM-LINUX-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://www.linux.org/)
+[![Automated Tests](https://img.shields.io/badge/AUTOMATED_TESTS-23%2F23_PASS-2EA043?style=for-the-badge)](https://zenodo.org/records/24139693)
+
+[![Proprietary License](https://img.shields.io/badge/LICENSE-PROPRIETARY-E67E22?style=for-the-badge)](https://zenodo.org/records/24139693)
+[![Zenodo Publication](https://img.shields.io/badge/PUBLICATION-ZENODO-1682D4?style=for-the-badge&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.24139693)
+[![GitHub Repository](https://img.shields.io/badge/REPOSITORY-GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BidyutMazumdar/QVIC-Global)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0007--5615--3558-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0007-5615-3558)
 
 </p>
 
+---
+
 **QVIC-Global™ (Global Cryptographic Migration Intelligence)** is a proprietary commercial software intellectual property asset designed to support structured cryptographic inventory assessment, cryptographic dependency intelligence, configurable advisory prioritization, migration governance and enterprise cryptographic modernization planning.
 
-The V2.0.0 release provides an executable Python-based implementation combining a computational domain engine, structured inventory processing, dependency graph analysis, migration-planning capabilities, a local FastAPI evaluation interface, tenant-scoped SQLite persistence, evidence-handling utilities and extensible hardware connector architecture.
+QVIC-Global™ V2.0.0 provides an executable Python-based software implementation integrating a computational domain engine, structured cryptographic inventory processing, directed dependency graph analysis, dependency-aware migration planning, a local FastAPI evaluation interface, tenant-scoped SQLite persistence, evidence-handling utilities and an extensible hardware connector architecture.
 
-**QVIC-Global™ is a commercial software and intellectual property licensing asset. It is not an academic research project, research paper, research dataset, open-source project or freely reusable research framework.**
+**QVIC-Global™ is PROPRIETARY COMMERCIAL SOFTWARE INTELLECTUAL PROPERTY.**
+
+It is a commercial software licensing asset, not an academic research project, research paper, research dataset, open-source project or freely reusable research framework.
 
 ---
 
-## 1. Official Project and Repository Information
+## 1. OFFICIAL PROJECT IDENTITY
 
 | Attribute | Official Information |
 |---|---|
 | Product Name | QVIC-Global™ |
 | Full Name | Global Cryptographic Migration Intelligence |
-| Product Category | Proprietary Commercial Software |
-| Intellectual Property Classification | Commercial Software Intellectual Property |
-| Current Published Version | V2.0.0 |
-| Software Release | 2.0.0 |
+| Product Classification | Proprietary Commercial Software |
+| Intellectual Property Classification | Proprietary Commercial Software IP |
+| Release Version | V2.0.0 |
+| Software Version | 2.0.0 |
 | Publication Date | 11 November 2026 |
 | Resource Type | Software |
-| Distribution Classification | Restricted-access commercial software archive |
+| Distribution | Restricted |
 | Programming Language | Python |
 | Minimum Python Version | 3.11 |
 | Primary Evaluation Environment | Linux x86_64 |
-| API Technology | FastAPI |
+| API Framework | FastAPI |
 | Operational Evaluation Database | SQLite |
-| Dependency Analysis | Directed Graph Intelligence |
-| Prioritization Model | Seven-Factor Weighted Linear Model |
-| Stated Creator | Bidyut Mazumdar |
+| Dependency Architecture | Directed Dependency Graph |
+| Prioritization Architecture | Seven-Factor Weighted Linear Model |
+| Creator | Bidyut Mazumdar |
 | Stated Rights Holder | Bidyut Mazumdar |
-| ORCID | [0009-0007-5615-3558](https://orcid.org/0009-0007-5615-3558) |
-| Proprietary Licence | QVIC-Global™ Proprietary Commercial Rights and Limited Evaluation License v1.0 |
-| Previous Release | V1.1.2 |
-| Previous Release Date | 15 October 2026 |
+| ORCID | 0009-0007-5615-3558 |
+| Governing Licence | QVIC-Global™ Proprietary Commercial Rights and Limited Evaluation License v1.0 |
+| Previous Version | V1.1.2 |
+| Previous Publication Date | 15 October 2026 |
 | Publisher | Bidyut Mazumdar |
 
-### Official Project Links
+### Official Project and Publication Links
 
-- **GitHub Repository:** [QVIC-Global™ — Official GitHub Repository](https://github.com/BidyutMazumdar/QVIC-Global)
-- **GitHub Owner:** [BidyutMazumdar](https://github.com/BidyutMazumdar)
-- **Repository Issues:** [Report or discuss repository issues](https://github.com/BidyutMazumdar/QVIC-Global/issues)
-- **Pull Requests:** [Repository Pull Requests](https://github.com/BidyutMazumdar/QVIC-Global/pulls)
-- **GitHub Releases:** [QVIC-Global™ Releases](https://github.com/BidyutMazumdar/QVIC-Global/releases)
-- **GitHub Repository Activity:** [Repository Activity](https://github.com/BidyutMazumdar/QVIC-Global/activity)
-- **Official Zenodo Record:** [QVIC-Global™ V2.0.0](https://zenodo.org/records/24139693)
-- **Version-Specific DOI:** [10.5281/zenodo.24139693](https://doi.org/10.5281/zenodo.24139693)
-- **All-Versions DOI:** [10.5281/zenodo.18378900](https://doi.org/10.5281/zenodo.18378900)
-- **Previous Release:** [QVIC-Global™ V1.1.2](https://zenodo.org/records/18378901)
-- **Previous Release DOI:** [10.5281/zenodo.18378901](https://doi.org/10.5281/zenodo.18378901)
-- **ORCID Researcher Identifier:** [Bidyut Mazumdar — ORCID](https://orcid.org/0009-0007-5615-3558)
+| Resource | Official Link |
+|---|---|
+| GitHub Repository | [QVIC-Global™](https://github.com/BidyutMazumdar/QVIC-Global) |
+| GitHub Owner | [Bidyut Mazumdar](https://github.com/BidyutMazumdar) |
+| Official README | [README.md](https://github.com/BidyutMazumdar/QVIC-Global/blob/main/README.md) |
+| Repository Issues | [GitHub Issues](https://github.com/BidyutMazumdar/QVIC-Global/issues) |
+| Pull Requests | [GitHub Pull Requests](https://github.com/BidyutMazumdar/QVIC-Global/pulls) |
+| Repository Activity | [GitHub Activity](https://github.com/BidyutMazumdar/QVIC-Global/activity) |
+| GitHub Releases | [QVIC-Global Releases](https://github.com/BidyutMazumdar/QVIC-Global/releases) |
+| GitHub Contributors | [Contributors](https://github.com/BidyutMazumdar/QVIC-Global/graphs/contributors) |
+| Zenodo Publication | [Official V2.0.0 Record](https://zenodo.org/records/24139693) |
+| Version-Specific DOI | [10.5281/zenodo.24139693](https://doi.org/10.5281/zenodo.24139693) |
+| All-Versions DOI | [10.5281/zenodo.18378900](https://doi.org/10.5281/zenodo.18378900) |
+| Previous Release | [V1.1.2 Zenodo Record](https://zenodo.org/records/18378901) |
+| Previous Version DOI | [10.5281/zenodo.18378901](https://doi.org/10.5281/zenodo.18378901) |
+| Creator ORCID | [0009-0007-5615-3558](https://orcid.org/0009-0007-5615-3558) |
 
 ---
 
-## 2. Executive Commercial Product Definition
+## 2. EXECUTIVE COMMERCIAL PRODUCT DEFINITION
 
 ### 2.1 Product Overview
 
@@ -81,98 +92,106 @@ QVIC-Global™ V2.0.0 is an executable commercial software implementation for st
 
 The platform provides computational mechanisms for organizing supplied cryptographic inventory records, evaluating assessment factors, identifying dependency relationships, calculating advisory prioritization values and generating dependency-aware migration-planning sequences.
 
-Its architecture combines the following principal capabilities:
+The release integrates the following principal technology components:
 
-1. Cryptographic inventory processing and validation.
-2. Seven-factor weighted advisory prioritization.
-3. Directed dependency graph construction.
-4. Topological dependency ordering.
-5. Dependency-cycle detection.
-6. Downstream dependency impact identification.
-7. Dependency-aware migration planning.
-8. Local FastAPI evaluation services.
-9. Tenant-scoped SQLite persistence.
-10. Browser-based evaluation console.
-11. SHA-256 file-integrity operations.
-12. Local hash-linked JSONL event records.
-13. Extensible hardware connector contract.
-14. Simulated hardware adapter.
-15. Command-line evaluation workflows.
-16. Linux installation and systemd integration.
-17. Docker deployment resources.
-18. Mathematical specifications and numerical test vectors.
-19. Automated software verification resources.
-20. Commercial intellectual property and licensing documentation.
+1. Executable Python computational engine.
+2. Structured cryptographic inventory processing.
+3. Configurable seven-factor weighted prioritization engine.
+4. Directed dependency graph intelligence.
+5. Topological dependency ordering.
+6. Dependency-cycle detection.
+7. Downstream dependency impact identification.
+8. Dependency-aware draft migration planning.
+9. Local FastAPI evaluation interface.
+10. Tenant-scoped SQLite persistence.
+11. Browser-based evaluation console.
+12. SHA-256 file-integrity operations.
+13. Local hash-linked JSONL event records.
+14. Extensible hardware connector contract.
+15. Simulated hardware adapter.
+16. Command-line evaluation workflows.
+17. Linux installation and systemd integration.
+18. Docker deployment resources.
+19. Mathematical specifications and numerical test vectors.
+20. Automated software verification resources.
+21. Commercial IP and licensing documentation.
 
-### 2.2 Commercial Product Positioning
+### 2.2 Commercial Positioning
 
-QVIC-Global™ is positioned as a licensable enterprise software technology asset.
+QVIC-Global™ is positioned as a proprietary, licensable enterprise software technology asset.
 
-Its commercial purpose is to support controlled technical evaluation, enterprise software licensing, customer-funded pilots, authorized OEM integration, embedded software arrangements, technology transfer and separately negotiated royalty structures.
+Its intended commercial model encompasses:
+
+- Enterprise software licensing.
+- Paid technical evaluation.
+- Customer-funded pilot arrangements.
+- OEM and embedded software licensing.
+- Authorized technology transfer.
+- Separately funded engineering and integration.
+- Contractually negotiated royalties.
+- Maintenance and technical support agreements.
 
 **The commercial offering concerns the software implementation, associated original technical materials and expressly authorized intellectual property rights.**
 
-It does not represent an already-operated enterprise SaaS business, an independently certified cybersecurity product or an autonomous production cryptographic migration service.
+The V2.0.0 release is an evaluation-stage software implementation. It is not represented as an already-operated production SaaS business, autonomous production cryptographic migration controller, certified cybersecurity product or independently validated physical hardware-control system.
 
-### 2.3 Core Commercial Value Proposition
+### 2.3 Commercial Value Proposition
 
-The principal commercial value proposition is the combination of:
+The documented product proposition combines:
 
-- Structured cryptographic inventory intelligence.
+- Cryptographic inventory intelligence.
 - Configurable mathematical prioritization.
 - Dependency-aware assessment.
 - Migration-planning computation.
 - Evidence and integrity-handling utilities.
-- Local service and evaluation interfaces.
-- Defined integration boundaries.
-- Documented implementation limitations.
+- Local API and evaluation interfaces.
+- Integration architecture.
+- Documented implementation boundaries.
 - Proprietary enterprise licensing architecture.
 
 ---
 
-## 3. Enterprise Application Domains
+## 3. ENTERPRISE APPLICATION DOMAINS
 
 QVIC-Global™ is designed to support technical evaluation and planning activities associated with cryptographic modernization.
 
 ### 3.1 Intended Application Areas
 
-1. Enterprise cryptographic modernization.
+1. Enterprise cryptographic modernization planning.
 2. Post-Quantum Cryptography (PQC) transition assessment.
-3. Cryptographic asset inventory organization.
+3. Cryptographic inventory organization.
 4. Cryptographic dependency mapping.
-5. Cryptographic technology-transition planning.
-6. Enterprise infrastructure modernization.
-7. Migration governance.
+5. Technology migration prioritization.
+6. Enterprise infrastructure modernization planning.
+7. Cryptographic governance and assessment workflows.
 8. Dependency-aware migration sequencing.
-9. Cryptographic assessment prioritization.
-10. Evidence-supported modernization planning.
+9. Technical evaluation of cryptographic transition requirements.
+10. Evidence-supported migration planning.
 
 ### 3.2 Potential Commercial Licensee Categories
 
-| Licensee Category | Potential Application |
+| Potential Licensee | Potential Application |
 |---|---|
-| Financial Institutions | Cryptographic modernization planning |
-| Banking Organizations | Enterprise cryptographic inventory assessment |
-| Insurance Groups | Technology-transition governance |
-| Telecommunications Operators | Infrastructure dependency assessment |
-| Cloud Providers | Cryptographic modernization planning |
-| Cybersecurity Companies | Software integration and licensing |
-| Enterprise System Integrators | Customer-specific implementation |
+| Financial institutions | Cryptographic modernization planning |
+| Banking organizations | Enterprise inventory assessment |
+| Insurance groups | Technology-transition governance |
+| Telecommunications operators | Infrastructure dependency assessment |
+| Cloud and infrastructure providers | Cryptographic modernization |
+| Cybersecurity companies | Software integration and licensing |
+| Enterprise system integrators | Customer-specific implementation |
 | Technology OEMs | Authorized embedded integration |
-| Government Organizations | Authorized institutional evaluation |
-| Enterprise Technology Providers | Software licensing and technology transfer |
+| Government organizations | Authorized institutional evaluation |
+| Enterprise technology providers | Enterprise licensing and technology transfer |
 
-**These categories represent potential commercial markets and licensee profiles. They do not establish existing customers, contracts, deployments, partnerships or procurement approvals.**
+**These are prospective application and licensee categories. They do not represent existing customers, contracts, deployments, partnerships or procurement approvals.**
 
 ---
 
-## 4. Product Architecture
+## 4. PRODUCT ARCHITECTURE
 
-QVIC-Global™ V2.0.0 is organized into separable computational, data-processing, dependency-intelligence, service, storage, interface and deployment components.
+QVIC-Global™ V2.0.0 is organized around separable computational, data-processing, dependency-intelligence, service, storage, interface and deployment components.
 
-### 4.1 Core Computational Engine
-
-The computational engine provides the principal software functionality.
+### 4.1 Core Computational Architecture
 
 | Component | Implemented Responsibility |
 |---|---|
@@ -183,7 +202,7 @@ The computational engine provides the principal software functionality.
 | Evidence Module | SHA-256 hashing and local event records |
 | Tenant Store | Tenant-scoped SQLite persistence |
 | API Layer | Local FastAPI evaluation interface |
-| Command-Line Interface | Example computational workflows |
+| Command-Line Interface | Computational evaluation workflows |
 | Browser Console | Local browser-based evaluation |
 | Hardware Connector | Integration contract and simulated adapter |
 
@@ -191,17 +210,17 @@ The computational engine provides the principal software functionality.
 
 The implementation separates computational functionality from service interfaces, persistence mechanisms, evaluation interfaces and deployment resources.
 
-This separation provides a foundation for potential subsequent engineering, customer-specific integration and separately authorized commercial development.
+This separation provides an engineering foundation for potential subsequent development, customer-specific integration and separately authorized commercial implementation.
 
-It does not establish that the architecture has undergone independent production-scale validation.
+It does not establish independent production-scale architecture validation.
 
 ---
 
-## 5. Cryptographic Inventory Intelligence
+## 5. CRYPTOGRAPHIC INVENTORY INTELLIGENCE
 
 ### 5.1 Implemented Capabilities
 
-The inventory subsystem supports the structured representation and processing of supplied cryptographic asset records.
+The inventory subsystem supports structured representation and processing of supplied cryptographic asset records.
 
 Implemented functionality includes:
 
@@ -212,7 +231,7 @@ Implemented functionality includes:
 - Assessment record handling.
 - Inventory-related documentation.
 
-### 5.2 Implementation Boundaries
+### 5.2 Operational Boundaries
 
 The current implementation processes supplied records.
 
@@ -231,11 +250,11 @@ It does not extract cryptographic secrets or production cryptographic keys.
 
 ---
 
-## 6. Cryptographic Dependency Intelligence
+## 6. CRYPTOGRAPHIC DEPENDENCY INTELLIGENCE
 
-### 6.1 Implemented Graph Intelligence
+### 6.1 Implemented Graph Capabilities
 
-The dependency subsystem represents supplied relationships between cryptographic assets and associated system components through directed graph structures.
+The dependency subsystem represents supplied relationships between cryptographic assets and associated system components using directed graph structures.
 
 Implemented capabilities include:
 
@@ -244,23 +263,23 @@ Implemented capabilities include:
 3. Topological ordering.
 4. Dependency-cycle detection.
 5. Downstream dependency impact identification.
-6. Dependency-aware migration-planning support.
+6. Dependency-aware planning support.
 
-### 6.2 Dependency Analysis Model
+### 6.2 Dependency Analysis
 
 The graph architecture provides a computational representation of relationships between supplied assets.
 
-Its outputs can support the identification of ordering constraints and downstream dependencies relevant to migration planning.
+Its outputs can support identification of ordering constraints and downstream dependencies relevant to migration planning.
 
 ### 6.3 Limitations
 
-Dependency analysis is limited by the relationships represented in the supplied records.
+Dependency analysis depends on the relationships represented in the supplied records.
 
 The implementation does not independently establish that every dependency within an organization's infrastructure has been discovered, verified or exhaustively mapped.
 
 ---
 
-## 7. Dependency-Aware Migration Planning
+## 7. DEPENDENCY-AWARE MIGRATION PLANNING
 
 The migration-planning engine generates proposed migration sequences using available assessment information and dependency relationships.
 
@@ -272,7 +291,7 @@ The migration-planning engine generates proposed migration sequences using avail
 - Planning-related computational outputs.
 - Supporting evaluation workflows.
 
-### 7.2 Operational Boundary
+### 7.2 Production Execution Boundary
 
 **Migration planning is implemented; production migration execution is not.**
 
@@ -289,7 +308,7 @@ Production implementation requires qualified engineering, environment-specific t
 
 ---
 
-## 8. Mathematical Prioritization Architecture
+## 8. MATHEMATICAL PRIORITIZATION ARCHITECTURE
 
 QVIC-Global™ V2.0.0 implements a configurable weighted linear prioritization model using seven normalized assessment factors.
 
@@ -354,8 +373,6 @@ For valid normalized inputs and valid weights:
 
 ### 8.6 Factor Sensitivity
 
-The direct sensitivity of the prioritization index to an individual assessment factor is:
-
 \[
 \frac{\partial P}{\partial x_j}=100w_j
 \]
@@ -372,7 +389,7 @@ For an alternative valid weight vector \(w'\):
 \Delta P=100(w'-w)^Tx
 \]
 
-### 8.8 Mathematical Interpretation
+### 8.8 Mathematical Interpretation and Limitations
 
 The configured weights are policy parameters.
 
@@ -405,9 +422,9 @@ Independent empirical calibration and predictive-performance validation have not
 
 ---
 
-## 9. API, Data Management and Tenant-Scoped Architecture
+## 9. API, DATABASE AND TENANT-SCOPED ARCHITECTURE
 
-### 9.1 Local FastAPI Evaluation Interface
+### 9.1 FastAPI Evaluation Interface
 
 The release includes a local FastAPI evaluation implementation.
 
@@ -436,7 +453,7 @@ A PostgreSQL reference schema is included as an engineering resource for potenti
 
 **PostgreSQL is not the operational database implementation in this release.**
 
-### 9.3 Enterprise Identity and Operational Boundaries
+### 9.3 Enterprise Identity and Operational Limitations
 
 The current release does not establish:
 
@@ -456,15 +473,15 @@ The current release does not establish:
 - Production customer-support operations.
 - Externally operated SaaS infrastructure.
 
-The API and tenant boundaries are prototype-level evaluation mechanisms and must not be interpreted as complete production multi-tenant security assurance.
+The API and tenant boundaries are prototype-level evaluation mechanisms, not evidence of complete production multi-tenant security assurance.
 
 ---
 
-## 10. Hardware Connector and Integration Architecture
+## 10. HARDWARE CONNECTOR AND INTEGRATION ARCHITECTURE
 
 QVIC-Global™ includes a hardware connector contract defining a software integration boundary for potential future connections to compatible devices and infrastructure.
 
-### 10.1 Implemented Components
+### 10.1 Included Components
 
 - Extensible hardware connector contract.
 - Simulated hardware adapter.
@@ -472,7 +489,7 @@ QVIC-Global™ includes a hardware connector contract defining a software integr
 
 ### 10.2 Hardware Integration Limitations
 
-The V2.0.0 release does not implement or independently validate:
+The V2.0.0 implementation does not implement or independently validate:
 
 - Physical cryptographic appliances.
 - Hardware Security Module integration.
@@ -488,7 +505,7 @@ Actual hardware integration requires compatible equipment, interface-specific en
 
 ---
 
-## 11. Linux Integration and Deployment Resources
+## 11. LINUX INTEGRATION AND DEPLOYMENT RESOURCES
 
 The software package includes resources for installation and service integration on an existing Linux distribution.
 
@@ -513,7 +530,7 @@ The software package includes resources for installation and service integration
 | Custom Linux kernel | Not included |
 | Custom bootloader | Not included |
 | Bootable operating-system image | Not included |
-| Independent operating system | Not included |
+| Independently developed operating system | Not included |
 
 The release targets an existing Linux environment.
 
@@ -521,7 +538,7 @@ It does not include an independently developed operating system, custom kernel, 
 
 ---
 
-## 12. Software Verification, Integrity and Release Evidence
+## 12. SOFTWARE VERIFICATION, INTEGRITY AND RELEASE EVIDENCE
 
 The V2.0.0 archive includes software verification and release-management resources intended to support technical inspection and controlled evaluation.
 
@@ -544,6 +561,13 @@ The V2.0.0 archive includes software verification and release-management resourc
 
 ### 12.2 Recorded Automated Test Results
 
+<p align="center">
+
+[![23 Tests Passed](https://img.shields.io/badge/AUTOMATED_TESTS-23%2F23_PASS-2EA043?style=for-the-badge)](https://zenodo.org/records/24139693)
+[![Zero Test Failures](https://img.shields.io/badge/TEST_FAILURES-0-success?style=for-the-badge)](https://zenodo.org/records/24139693)
+
+</p>
+
 | Verification Metric | Recorded Result |
 |---|---:|
 | Total Automated Tests | 23 |
@@ -557,14 +581,7 @@ The recorded execution used the Python source tree with its source directory mad
 
 The result supports the specific software behaviours exercised by the supplied test suite.
 
-It does not establish:
-
-- Complete functional correctness.
-- Independent security assurance.
-- Production readiness.
-- External security certification.
-- Universal deployment compatibility.
-- Independent mathematical validation.
+It does not establish complete functional correctness, independent security assurance, production readiness, external security certification or universal deployment compatibility.
 
 ### 12.3 Integrity and Reproducibility
 
@@ -585,11 +602,17 @@ No independent penetration test, external security audit, security certification
 
 ---
 
-## 13. Commercial Intellectual Property and Licensing Framework
+## 13. PROPRIETARY COMMERCIAL INTELLECTUAL PROPERTY
+
+<p align="center">
+
+[![IP Classification](https://img.shields.io/badge/IP_CLASSIFICATION-PROPRIETARY-8A2BE2?style=for-the-badge)](https://zenodo.org/records/24139693)
+[![Commercial Asset](https://img.shields.io/badge/ASSET-COMMERCIAL_SOFTWARE-0052CC?style=for-the-badge)](https://github.com/BidyutMazumdar/QVIC-Global)
+[![Rights Reserved](https://img.shields.io/badge/RIGHTS-ALL_RIGHTS_RESERVED-B71C1C?style=for-the-badge)](https://zenodo.org/records/24139693)
+
+</p>
 
 **QVIC-Global™ is proprietary commercial software intellectual property intended for controlled technical evaluation and separately negotiated commercial licensing.**
-
-The commercial model concerns authorized software use, associated original technical materials, implementation rights and contractual commercial exploitation permissions.
 
 ### 13.1 Governing Proprietary Licence
 
@@ -597,7 +620,7 @@ The commercial model concerns authorized software use, associated original techn
 
 QVIC-Global™ Proprietary Commercial Rights and Limited Evaluation License v1.0.
 
-**The applicable proprietary licence and separately executed written agreements govern authorized access, evaluation, use and commercial exploitation.**
+The applicable proprietary licence and separately executed written agreements govern authorized access, evaluation, use and commercial exploitation.
 
 ### 13.2 Enterprise Software Licensing
 
@@ -689,8 +712,6 @@ Development responsibilities, funding, milestones, acceptance criteria, backgrou
 
 ### 13.8 Royalty and Commercial Remuneration Architecture
 
-Potential remuneration structures include:
-
 | Commercial Structure | Potential Basis |
 |---|---|
 | Revenue-Based OEM Royalty | Contractually defined revenue |
@@ -708,13 +729,13 @@ All commercial remuneration obligations must be expressly established through se
 
 ---
 
-## 14. Intellectual Property Ownership and Rights Protection
+## 14. INTELLECTUAL PROPERTY OWNERSHIP AND RIGHTS PROTECTION
 
 ### 14.1 Stated Creator and Rights Holder
 
 **Bidyut Mazumdar**
 
-ORCID: [0009-0007-5615-3558](https://orcid.org/0009-0007-5615-3558)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0007--5615--3558-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0007-5615-3558)
 
 The release identifies Bidyut Mazumdar as its creator and stated rights holder.
 
@@ -737,13 +758,13 @@ Subject to applicable law, actual authorship, contribution history, contractual 
 
 **Copyright © 2026 Bidyut Mazumdar. All rights reserved, subject to applicable law and third-party rights.**
 
-QVIC-Global™ and its identified proprietary materials are made available under the applicable proprietary commercial evaluation and licensing terms.
+QVIC-Global™ and its identified proprietary materials are made available under proprietary commercial evaluation and licensing terms.
 
 No unrestricted commercial-use permission, ownership transfer, assignment or intellectual property licence is granted merely through publication or access to the resource.
 
 ### 14.3 Rights Not Granted by Publication
 
-Unless expressly authorized under the applicable evaluation terms or a separate written agreement signed by the rights holder, no permission is granted for:
+Unless expressly authorized under applicable evaluation terms or a separate written agreement signed by the rights holder, no permission is granted for:
 
 1. Commercial exploitation.
 2. Production deployment.
@@ -778,9 +799,9 @@ Commercial transactions remain subject to applicable law and appropriate contrac
 
 ---
 
-## 15. Release Archive Organization
+## 15. RELEASE ARCHIVE ORGANIZATION
 
-The V2.0.0 archive is organized into the following principal asset groups.
+The V2.0.0 archive is structured into the following principal asset groups.
 
 | Directory | Principal Contents |
 |---|---|
@@ -817,7 +838,7 @@ Its preservation does not establish that every legacy component has been indepen
 
 ---
 
-## 16. Installation and Technical Evaluation
+## 16. INSTALLATION AND TECHNICAL EVALUATION
 
 ### 16.1 System Requirements
 
@@ -852,7 +873,7 @@ Installation requirements depend on the target operating system, Python environm
 
 ---
 
-## 17. Implementation Status and Capability Classification
+## 17. IMPLEMENTATION STATUS AND CAPABILITY CLASSIFICATION
 
 The following capability matrix distinguishes implemented functionality, evaluation-stage components, engineering references and capabilities outside the V2.0.0 release scope.
 
@@ -888,7 +909,7 @@ This classification defines the commercial release boundary and must be consider
 
 ---
 
-## 18. Commercial Development and Expansion Roadmap
+## 18. COMMERCIAL DEVELOPMENT AND EXPANSION ROADMAP
 
 QVIC-Global™ provides a software foundation for potential subsequent development through separately funded engineering, commercial licensing and customer-specific integration.
 
@@ -927,7 +948,7 @@ The commercial model is focused on intellectual property licensing, authorized s
 
 ---
 
-## 19. Responsible Use and Operational Boundaries
+## 19. RESPONSIBLE USE AND OPERATIONAL BOUNDARIES
 
 QVIC-Global™ V2.0.0 is intended to support structured technical assessment and migration planning.
 
@@ -948,11 +969,11 @@ Dependency intelligence depends on the relationships represented in the supplied
 
 Evidence hashing establishes file identity against a reference hash, not the truth of the underlying information.
 
-The software must therefore be evaluated within the actual implementation, evidence and deployment boundaries documented in the release.
+The software must therefore be evaluated within the actual implementation, evidence and deployment boundaries documented in this release.
 
 ---
 
-## 20. Version History and DOI Identification
+## 20. VERSION HISTORY AND PERMANENT DOI IDENTIFICATION
 
 ### 20.1 Current Published Release — V2.0.0
 
@@ -962,7 +983,7 @@ The software must therefore be evaluated within the actual implementation, evide
 | Publication Date | 11 November 2026 |
 | Zenodo Record ID | 24139693 |
 | Version DOI | [10.5281/zenodo.24139693](https://doi.org/10.5281/zenodo.24139693) |
-| Record | [Official V2.0.0 Zenodo Record](https://zenodo.org/records/24139693) |
+| Official Record | [Zenodo V2.0.0](https://zenodo.org/records/24139693) |
 | Archive | `QVIC_Global_V2.0.0_Commercial_IP_Release.zip` |
 | Archive Size | 181.1 kB |
 | MD5 | `9eade45f942495b8b567810b2bd342ec` |
@@ -977,12 +998,14 @@ The software must therefore be evaluated within the actual implementation, evide
 | Publication Date | 15 October 2026 |
 | Zenodo Record ID | 18378901 |
 | Version DOI | [10.5281/zenodo.18378901](https://doi.org/10.5281/zenodo.18378901) |
-| Record | [QVIC-Global™ V1.1.2](https://zenodo.org/records/18378901) |
+| Official Record | [Zenodo V1.1.2](https://zenodo.org/records/18378901) |
 | Historical Status | Previous published release |
 
 V1.1.2 is preserved as a historical source baseline within the V2.0.0 archive.
 
 ### 20.3 All-Versions DOI
+
+[![All Versions](https://img.shields.io/badge/DOI-ALL_VERSIONS-1682D4?style=flat-square&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.18378900)
 
 [10.5281/zenodo.18378900](https://doi.org/10.5281/zenodo.18378900)
 
@@ -992,13 +1015,17 @@ The all-versions DOI identifies the QVIC-Global™ version family and resolves t
 
 ### 20.4 Recommended Software Citation
 
-Mazumdar, B. (2026). *QVIC-Global™ V2.0.0 — Commercial Cryptographic Migration Intelligence, Governance & Enterprise Planning Platform* (Version 2.0.0) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.24139693](https://doi.org/10.5281/zenodo.24139693)
+Mazumdar, B. (2026). *QVIC-Global™ V2.0.0 — Commercial Cryptographic Migration Intelligence, Governance & Enterprise Planning Platform* (Version 2.0.0) [Computer software]. Zenodo.
+
+[https://doi.org/10.5281/zenodo.24139693](https://doi.org/10.5281/zenodo.24139693)
 
 ---
 
-## 21. Official Zenodo Archive and Distribution Access
+## 21. OFFICIAL ZENODO ARCHIVE AND DISTRIBUTION ACCESS
 
 ### 21.1 Published Commercial Software Record
+
+[![Official Zenodo Record](https://img.shields.io/badge/OPEN_OFFICIAL_RECORD-ZENODO-1682D4?style=for-the-badge&logo=zenodo&logoColor=white)](https://zenodo.org/records/24139693)
 
 **Official Publication:**
 
@@ -1014,13 +1041,15 @@ Mazumdar, B. (2026). *QVIC-Global™ V2.0.0 — Commercial Cryptographic Migrati
 
 `QVIC_Global_V2.0.0_Commercial_IP_Release.zip`
 
+[![Download Commercial IP Archive](https://img.shields.io/badge/ARCHIVE-RESTRICTED_ZIP-E53935?style=for-the-badge&logo=files&logoColor=white)](https://zenodo.org/records/24139693/files/QVIC_Global_V2.0.0_Commercial_IP_Release.zip?download=1)
+
 **Direct ZIP Download:**
 
 [Download QVIC-Global™ V2.0.0 Commercial IP Release](https://zenodo.org/records/24139693/files/QVIC_Global_V2.0.0_Commercial_IP_Release.zip?download=1)
 
-**Zenodo Archive Preview and Record:**
+**Zenodo Record and Archive Information:**
 
-[Open the official Zenodo record and archive information](https://zenodo.org/records/24139693)
+[Open Official Archive Record](https://zenodo.org/records/24139693)
 
 | Archive Attribute | Recorded Value |
 |---|---|
@@ -1037,38 +1066,96 @@ Public metadata visibility does not grant unrestricted access to the software or
 
 ---
 
-## 22. Official External References and Technical Resources
+## 22. INTERNATIONAL TECHNICAL STANDARDS AND OFFICIAL REFERENCES
 
-### 22.1 Project and Publication References
+The following external resources provide relevant technical documentation, standards information and ecosystem references.
 
-- [Official GitHub Repository](https://github.com/BidyutMazumdar/QVIC-Global)
-- [GitHub Repository Owner](https://github.com/BidyutMazumdar)
-- [Official Zenodo V2.0.0 Record](https://zenodo.org/records/24139693)
-- [V2.0.0 Permanent DOI](https://doi.org/10.5281/zenodo.24139693)
-- [All-Versions DOI](https://doi.org/10.5281/zenodo.18378900)
-- [Historical V1.1.2 Publication](https://zenodo.org/records/18378901)
-- [Historical V1.1.2 DOI](https://doi.org/10.5281/zenodo.18378901)
-- [Creator ORCID Profile](https://orcid.org/0009-0007-5615-3558)
+### 22.1 Cryptography and Post-Quantum Cryptography
 
-### 22.2 Technical Standards and Official Documentation
+| Organization / Resource | Official Reference |
+|---|---|
+| NIST Post-Quantum Cryptography | [NIST PQC Project](https://csrc.nist.gov/projects/post-quantum-cryptography) |
+| NIST Cryptographic Standards | [Cryptographic Standards and Guidelines](https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines) |
+| NIST Computer Security Resource Center | [NIST CSRC](https://csrc.nist.gov/) |
+| IETF | [Internet Engineering Task Force](https://www.ietf.org/) |
+| Internet-Drafts and RFCs | [RFC Editor](https://www.rfc-editor.org/) |
+| ENISA | [European Union Agency for Cybersecurity](https://www.enisa.europa.eu/) |
+| ETSI | [European Telecommunications Standards Institute](https://www.etsi.org/) |
 
-- [Python Official Documentation](https://docs.python.org/3/)
-- [Python Packaging User Guide](https://packaging.python.org/)
-- [FastAPI Documentation](https://fastapi.tiangolo.com/)
-- [SQLite Official Documentation](https://www.sqlite.org/docs.html)
-- [Docker Documentation](https://docs.docker.com/)
-- [systemd Documentation](https://systemd.io/)
-- [Linux Kernel Documentation](https://docs.kernel.org/)
-- [SPDX Official Website](https://spdx.dev/)
-- [NIST Post-Quantum Cryptography Project](https://csrc.nist.gov/projects/post-quantum-cryptography)
-- [NIST Cryptographic Standards and Guidelines](https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines)
-- [OWASP Official Website](https://owasp.org/)
+### 22.2 Software Engineering and Infrastructure
 
-These references provide access to relevant external technical documentation and standards resources. Their inclusion does not imply certification, endorsement or formal affiliation.
+| Technology | Official Reference |
+|---|---|
+| Python | [Python Documentation](https://docs.python.org/3/) |
+| Python Packaging | [Python Packaging User Guide](https://packaging.python.org/) |
+| FastAPI | [FastAPI Documentation](https://fastapi.tiangolo.com/) |
+| SQLite | [SQLite Documentation](https://www.sqlite.org/docs.html) |
+| PostgreSQL | [PostgreSQL Documentation](https://www.postgresql.org/docs/) |
+| Docker | [Docker Documentation](https://docs.docker.com/) |
+| Linux | [Linux Kernel Documentation](https://docs.kernel.org/) |
+| systemd | [systemd Documentation](https://systemd.io/) |
+| Git | [Git Documentation](https://git-scm.com/doc) |
+| GitHub | [GitHub Documentation](https://docs.github.com/) |
+
+### 22.3 Software Supply Chain and Security
+
+| Resource | Official Reference |
+|---|---|
+| SPDX | [SPDX Specification and Resources](https://spdx.dev/) |
+| OWASP | [OWASP Foundation](https://owasp.org/) |
+| OWASP Software Assurance | [OWASP Projects](https://owasp.org/projects/) |
+| OpenSSF | [Open Source Security Foundation](https://openssf.org/) |
+| SLSA | [Supply-chain Levels for Software Artifacts](https://slsa.dev/) |
+| CVE | [Common Vulnerabilities and Exposures](https://www.cve.org/) |
+| CVSS | [Common Vulnerability Scoring System](https://www.first.org/cvss/) |
+| CISA | [Cybersecurity and Infrastructure Security Agency](https://www.cisa.gov/) |
+
+**Reference boundary:** The inclusion of external technical resources does not imply certification, endorsement, formal affiliation, compliance or validation of QVIC-Global™ by any referenced organization.
 
 ---
 
-## 23. Commercial Enquiries and Licensing
+## 23. REPOSITORY GOVERNANCE AND PROJECT NAVIGATION
+
+The GitHub repository provides the public project identification and documentation location for QVIC-Global™.
+
+### 23.1 Official Repository Navigation
+
+<p align="center">
+
+[![Repository](https://img.shields.io/badge/GITHUB-REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BidyutMazumdar/QVIC-Global)
+[![README](https://img.shields.io/badge/DOCUMENTATION-README-0969DA?style=for-the-badge&logo=readthedocs&logoColor=white)](https://github.com/BidyutMazumdar/QVIC-Global/blob/main/README.md)
+[![Issues](https://img.shields.io/badge/PROJECT-ISSUES-D97706?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BidyutMazumdar/QVIC-Global/issues)
+[![Activity](https://img.shields.io/badge/REPOSITORY-ACTIVITY-6F42C1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BidyutMazumdar/QVIC-Global/activity)
+
+</p>
+
+| Repository Resource | Direct Link |
+|---|---|
+| Main Repository | [QVIC-Global](https://github.com/BidyutMazumdar/QVIC-Global) |
+| Main Branch | [main](https://github.com/BidyutMazumdar/QVIC-Global/tree/main) |
+| README | [README.md](https://github.com/BidyutMazumdar/QVIC-Global/blob/main/README.md) |
+| Issues | [Issues](https://github.com/BidyutMazumdar/QVIC-Global/issues) |
+| Pull Requests | [Pull Requests](https://github.com/BidyutMazumdar/QVIC-Global/pulls) |
+| Releases | [Releases](https://github.com/BidyutMazumdar/QVIC-Global/releases) |
+| Activity | [Activity](https://github.com/BidyutMazumdar/QVIC-Global/activity) |
+| Contributors | [Contributors](https://github.com/BidyutMazumdar/QVIC-Global/graphs/contributors) |
+
+### 23.2 Repository Publication Boundary
+
+The GitHub repository and the restricted Zenodo software archive serve different distribution purposes.
+
+- GitHub provides the public repository identity and README documentation.
+- Zenodo provides the published version-specific commercial software record.
+- The V2.0.0 ZIP archive is subject to restricted file access.
+- GitHub release publication and GitHub package publication are separate from the Zenodo publication.
+
+The repository information supplied for this release indicates that no GitHub releases or packages have been published.
+
+The existence of the Zenodo V2.0.0 release does not imply a corresponding GitHub Release or GitHub Package.
+
+---
+
+## 24. COMMERCIAL ENQUIRIES AND LICENSING
 
 Commercial licensing and authorized technical evaluation enquiries may concern:
 
@@ -1088,41 +1175,15 @@ All commercial permissions, financial terms, development responsibilities and in
 
 **No commercial agreement, customer relationship, partnership, royalty commitment or production deployment should be inferred from this repository or its publication metadata.**
 
-For official project and publication information, use the links provided in this README.
+For official project and publication information, refer to:
+
+- [QVIC-Global™ GitHub Repository](https://github.com/BidyutMazumdar/QVIC-Global)
+- [Official Zenodo V2.0.0 Record](https://zenodo.org/records/24139693)
+- [Creator and Rights Holder ORCID](https://orcid.org/0009-0007-5615-3558)
 
 ---
 
-## 24. Repository and Release Governance
-
-The GitHub repository serves as the public project identification and documentation location for QVIC-Global™.
-
-### 24.1 Repository Navigation
-
-| Resource | Link |
-|---|---|
-| Repository | [QVIC-Global](https://github.com/BidyutMazumdar/QVIC-Global) |
-| Source Code | [Code](https://github.com/BidyutMazumdar/QVIC-Global/tree/main) |
-| README | [README.md](https://github.com/BidyutMazumdar/QVIC-Global/blob/main/README.md) |
-| Issues | [Issues](https://github.com/BidyutMazumdar/QVIC-Global/issues) |
-| Pull Requests | [Pull Requests](https://github.com/BidyutMazumdar/QVIC-Global/pulls) |
-| Releases | [Releases](https://github.com/BidyutMazumdar/QVIC-Global/releases) |
-| Activity | [Activity](https://github.com/BidyutMazumdar/QVIC-Global/activity) |
-| Contributors | [Contributors](https://github.com/BidyutMazumdar/QVIC-Global/graphs/contributors) |
-
-### 24.2 Release Identification
-
-The official published V2.0.0 software record is identified by:
-
-- Version: `2.0.0`
-- Zenodo Record: `24139693`
-- DOI: `10.5281/zenodo.24139693`
-- All-Versions DOI: `10.5281/zenodo.18378900`
-
-The GitHub repository's release and package sections should not be interpreted as containing a published GitHub release or package unless such publication is separately made available.
-
----
-
-## 25. Final Commercial Product and Intellectual Property Declaration
+## 25. FINAL COMMERCIAL PRODUCT AND INTELLECTUAL PROPERTY DECLARATION
 
 **QVIC-Global™ V2.0.0 is a proprietary commercial intellectual property and executable enterprise software asset.**
 
@@ -1142,7 +1203,7 @@ Its documented commercial and technical proposition is based on the combination 
 12. Defined intellectual property and licensing boundaries.
 13. An enterprise, OEM, technology-transfer and royalty licensing model.
 
-### Official Product Classification
+### 25.1 Official Product Classification
 
 | Classification | Declaration |
 |---|---|
@@ -1153,7 +1214,8 @@ Its documented commercial and technical proposition is based on the combination 
 | Resource Type | Software |
 | Distribution | Restricted-access commercial software archive |
 | Commercial Model | Proprietary Software Licensing |
-| Rights Holder | Bidyut Mazumdar |
+| Creator | Bidyut Mazumdar |
+| Stated Rights Holder | Bidyut Mazumdar |
 | ORCID | [0009-0007-5615-3558](https://orcid.org/0009-0007-5615-3558) |
 | Version DOI | [10.5281/zenodo.24139693](https://doi.org/10.5281/zenodo.24139693) |
 | All-Versions DOI | [10.5281/zenodo.18378900](https://doi.org/10.5281/zenodo.18378900) |
@@ -1161,7 +1223,7 @@ Its documented commercial and technical proposition is based on the combination 
 | Official Publication | [Zenodo V2.0.0](https://zenodo.org/records/24139693) |
 | Governing Licence | QVIC-Global™ Proprietary Commercial Rights and Limited Evaluation License v1.0 |
 
-### Final Rights Declaration
+### 25.2 Final Rights Declaration
 
 **Copyright © 2026 Bidyut Mazumdar. All rights reserved, subject to applicable law and third-party rights.**
 
@@ -1171,30 +1233,17 @@ No unrestricted commercial-use permission, ownership transfer, assignment, exclu
 
 Third-party components remain governed by their respective owners' licences, notices and legal conditions.
 
-**PROPRIETARY COMMERCIAL INTELLECTUAL PROPERTY.**
-
-**COMMERCIAL SOFTWARE LICENSING ASSET.**
-
-**RESTRICTED-ACCESS DISTRIBUTION.**
-
-**NOT AN OPEN-SOURCE RELEASE.**
-
-**NOT AN ACADEMIC RESEARCH PROJECT.**
-
-**NOT A RESEARCH DATASET OR FREELY REUSABLE RESEARCH FRAMEWORK.**
-
----
-
 <p align="center">
 
-**QVIC-Global™ V2.0.0**
+[![PROPRIETARY COMMERCIAL IP](https://img.shields.io/badge/STATUS-PROPRIETARY_COMMERCIAL_IP-8A2BE2?style=for-the-badge)](https://zenodo.org/records/24139693)
 
-**GLOBAL CRYPTOGRAPHIC MIGRATION INTELLIGENCE**
+[![COMMERCIAL SOFTWARE](https://img.shields.io/badge/CLASSIFICATION-COMMERCIAL_SOFTWARE-0052CC?style=for-the-badge)](https://github.com/BidyutMazumdar/QVIC-Global)
 
-[![Commercial IP](https://img.shields.io/badge/COMMERCIAL-IP-8A2BE2?style=for-the-badge)](https://zenodo.org/records/24139693)
-[![Proprietary](https://img.shields.io/badge/RIGHTS-PROPRIETARY-red?style=for-the-badge)](https://zenodo.org/records/24139693)
-[![Zenodo](https://img.shields.io/badge/PUBLICATION-ZENODO-1682D4?style=for-the-badge&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.24139693)
-[![GitHub](https://img.shields.io/badge/REPOSITORY-GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BidyutMazumdar/QVIC-Global)
+[![RESTRICTED DISTRIBUTION](https://img.shields.io/badge/DISTRIBUTION-RESTRICTED-E53935?style=for-the-badge)](https://zenodo.org/records/24139693)
+
+[![VERSION 2.0.0](https://img.shields.io/badge/RELEASE-V2.0.0-0288D1?style=for-the-badge)](https://doi.org/10.5281/zenodo.24139693)
+
+**QVIC-Global™ — GLOBAL CRYPTOGRAPHIC MIGRATION INTELLIGENCE**
 
 **Creator and Stated Rights Holder**
 
@@ -1202,8 +1251,12 @@ Third-party components remain governed by their respective owners' licences, not
 
 [ORCID: 0009-0007-5615-3558](https://orcid.org/0009-0007-5615-3558)
 
-**Copyright © 2026 Bidyut Mazumdar. All Rights Reserved.**
+[Official GitHub Repository](https://github.com/BidyutMazumdar/QVIC-Global) · [Official Zenodo Publication](https://zenodo.org/records/24139693) · [Permanent DOI](https://doi.org/10.5281/zenodo.24139693)
+
+**COPYRIGHT © 2026 BIDYUT MAZUMDAR. ALL RIGHTS RESERVED.**
 
 *Subject to applicable law, third-party rights and the governing proprietary commercial licence.*
+
+**PROPRIETARY COMMERCIAL INTELLECTUAL PROPERTY — NOT AN OPEN-SOURCE RELEASE — NOT AN ACADEMIC RESEARCH PROJECT — NOT A RESEARCH DATASET — NOT A FREELY REUSABLE RESEARCH FRAMEWORK.**
 
 </p>
