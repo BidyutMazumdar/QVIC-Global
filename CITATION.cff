@@ -1,0 +1,70 @@
+cff-version: 1.2.0
+message: >-
+  If you use, evaluate, reference, or build upon QVIC-Global™ V2.0.0,
+  please cite the version-specific Zenodo record listed below.
+type: software
+
+title: >-
+  QVIC-Global™ V2.0.0 — Commercial Cryptographic Migration Intelligence,
+  Governance & Enterprise Planning Platform
+
+authors:
+  - family-names: Mazumdar
+    given-names: Bidyut
+    orcid: "https://orcid.org/0009-0007-5615-3558"
+
+version: "2.0.0"
+date-released: "2026-11-11"
+
+doi: "10.5281/zenodo.24139693"
+url: "https://zenodo.org/records/24139693"
+repository-code: "https://github.com/BidyutMazumdar/QVIC-Global"
+
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.18378900"
+    description: "Concept DOI identifying the QVIC-Global version family."
+
+keywords:
+  - cryptographic migration
+  - post-quantum cryptography
+  - PQC transition assessment
+  - cryptographic inventory
+  - dependency graph analysis
+  - migration planning
+  - migration governance
+  - advisory prioritization
+  - enterprise software
+  - Python
+
+abstract: >-
+  QVIC-Global™ V2.0.0 is a proprietary Python-based commercial software
+  implementation for structured cryptographic inventory processing,
+  configurable weighted advisory prioritization, dependency graph analysis,
+  dependency-aware migration planning, and supporting governance workflows.
+  The release includes a local FastAPI evaluation interface, tenant-scoped
+  SQLite persistence, SHA-256 file-integrity operations, local hash-linked
+  event records, a simulated hardware connector, command-line workflows,
+  and Linux integration resources. The implementation operates on supplied
+  inventory and dependency records. Its prioritization model is advisory
+  and has not undergone independent empirical validation. The release is
+  an evaluation-stage implementation, not a production-operated SaaS
+  service, autonomous migration controller, or independently certified
+  cybersecurity product.
+
+license: "LicenseRef-QVIC-Global-Proprietary"
+
+preferred-citation:
+  type: software
+  authors:
+    - family-names: Mazumdar
+      given-names: Bidyut
+      orcid: "https://orcid.org/0009-0007-5615-3558"
+  title: >-
+    QVIC-Global™ V2.0.0 — Commercial Cryptographic Migration Intelligence,
+    Governance & Enterprise Planning Platform
+  version: "2.0.0"
+  date-released: "2026-11-11"
+  publisher: "Bidyut Mazumdar"
+  doi: "10.5281/zenodo.24139693"
+  url: "https://zenodo.org/records/24139693"
